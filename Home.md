@@ -7,8 +7,16 @@ My goal in this guide is to document the evolving best practices for CLJS develo
 Here are the topics that I want to cover. For now, this is just an outline. I will fill in the pieces as soon as I can. I welcome everyone to contribute and help complete this faster.
 
 ## The Stone Soup philosophy
+
+I don't want to write a book, or even a complete guide to ClojureScript programmning. Instead, I want to just:
+* Link to best-practice documents elsewhere on the web
+* Fill in just enough missing pieces to help hold this structure together
+* Invite colleagues to improve this document
+
+Most of this ClojureScript Stone Soup project will live in this wiki pages. The main project repository will, I think, only hold occasional bits of sample code.
+
 * [[Why Stone Soup?|Stone Soup]]
-* Please contribute
+* [[Please contribute|Contribute]
 * [[License|License]]
 
 ## What is Clojure?
