@@ -1,3 +1,5 @@
+# The Stone Soup Guide to ClojureScript
+
 I hope this will become a useful guide for ClojureScript (CLJS) developers. I am starting it now, April 2014, to "scratch my own itch". I am an occasional CLJS developer, fascinated by the power and flexibility of this new language but discouraged -- ironically enough -- by the rapid rate at which the development tool-chain is improving. Though this improvement is wonderful, it means that I spend way too much time upgrading my tools rather than focusing on my projects.
 
 My goal in this guide is to document the evolving best practices for CLJS development. I hope that I only need to bootstrap the effort before it becomes useful enough that other folks will add their knowledge and insights.
