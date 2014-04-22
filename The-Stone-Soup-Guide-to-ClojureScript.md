@@ -5,65 +5,64 @@ My goal in this guide is to document the evolving best practices for CLJS develo
 Here are the topics that I want to cover. For now, this is just an outline. I will fill in the pieces as soon as I can. I welcome everyone to contribute and help complete this faster.
 
 The Stone Soup philosophy
-	* Why Stone Soup?
-	* Please contribute
-	* License
+* Why Stone Soup?
+* Please contribute
+* License
 
 What is Clojure
-	* Lisp
-	* Functional programming
-	* Books to read
+* Lisp
+* Functional programming
+* Books to read
 
 Differences between ClojureScript and Clojure
-	* Java and JavaScript
-	* Hosted compilation
-	* Google Closure
+* Java and JavaScript
+* Hosted compilation
+* Google Closure
 
 Installing a ClojureScript development environment
-	* Java
-	* Clojure
-	* Leiningen
-	* Browser tools
+* Java
+* Clojure
+* Leiningen
+* Browser tools
 
 Building your first project
-	* Hello world with leiningen
+* Hello world with leiningen
 
 Frameworks and libraries
-	* Om
-	* Pedestal
-	* Dom manipulation
+* Om
+* Pedestal
+* Dom manipulation
 
 REPL based development
-	* Austin
+* Austin
 
 Interacting with your app
-	* Reloading namespaces
+* Reloading namespaces
 
-Useful libraries
 Related technologies
-	* HTML5
+* HTML5
 
 Client-server apps
-	* Ajax libs
-	* Scalability
-	* Databases
+* Ajax libs
+* Scalability
+* Databases
 
 Client-only apps
-	* Using local storage
-	* Communication
+* Using local storage
+* Communication
 
 Testing
-	* TDD
-	* Automated testing
-	* Phantoms
-	* Browser-based tools
+* TDD
+* Automated testing
+* PhantomJS
+* Browser-based tools
 
 Deployment
-	* Heroku
-	* Aws
+* Heroku
+* AWS
 
 Mobile apps
-	* Android
-	* iOS
-        * Microsoft
+* Android
+* iOS
+* Microsoft
 
