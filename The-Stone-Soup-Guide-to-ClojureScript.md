@@ -5,9 +5,9 @@ My goal in this guide is to document the evolving best practices for CLJS develo
 Here are the topics that I want to cover. For now, this is just an outline. I will fill in the pieces as soon as I can. I welcome everyone to contribute and help complete this faster.
 
 The Stone Soup philosophy
-* Why Stone Soup?
+* [[Why Stone Soup?|Stone Soup]]
 * Please contribute
-* License
+* [[License|License]]
 
 What is Clojure
 * Lisp
