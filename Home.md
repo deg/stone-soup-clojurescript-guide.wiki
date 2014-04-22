@@ -16,7 +16,7 @@ I don't want to write a book, or even a complete guide to ClojureScript programm
 Most of this ClojureScript Stone Soup project will live in this wiki pages. The main project repository will, I think, only hold occasional bits of sample code.
 
 * [[Why Stone Soup?|Stone Soup]]
-* [[Please contribute|Contribute]
+* [[Please contribute|Contribute]]
 * [[License|License]]
 
 ## What is Clojure?
