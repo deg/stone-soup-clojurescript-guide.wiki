@@ -1,0 +1,69 @@
+I hope this will become a useful guide for ClojureScript (CLJS) developers. I am starting it now, April 2014, to "scratch my own itch". I am an occasional CLJS developer, fascinated by the power and flexibility of this new language but discouraged -- ironically enough -- by the rapid rate at which the development tool-chain is improving. Though this improvement is wonderful, it means that I spend way too much time upgrading my tools rather than focusing on my projects.
+
+My goal in this guide is to document the evolving best practices for CLJS development. I hope that I only need to bootstrap the effort before it becomes useful enough that other folks will add their knowledge and insights.
+
+Here are the topics that I want to cover. For now, this is just an outline. I will fill in the pieces as soon as I can. I welcome everyone to contribute and help complete this faster.
+
+The Stone Soup philosophy
+	* Why Stone Soup?
+	* Please contribute
+	* License
+
+What is Clojure
+	* Lisp
+	* Functional programming
+	* Books to read
+
+Differences between ClojureScript and Clojure
+	* Java and JavaScript
+	* Hosted compilation
+	* Google Closure
+
+Installing a ClojureScript development environment
+	* Java
+	* Clojure
+	* Leiningen
+	* Browser tools
+
+Building your first project
+	* Hello world with leiningen
+
+Frameworks and libraries
+	* Om
+	* Pedestal
+	* Dom manipulation
+
+REPL based development
+	* Austin
+
+Interacting with your app
+	* Reloading namespaces
+
+Useful libraries
+Related technologies
+	* HTML5
+
+Client-server apps
+	* Ajax libs
+	* Scalability
+	* Databases
+
+Client-only apps
+	* Using local storage
+	* Communication
+
+Testing
+	* TDD
+	* Automated testing
+	* Phantoms
+	* Browser-based tools
+
+Deployment
+	* Heroku
+	* Aws
+
+Mobile apps
+	* Android
+	* iOS
+        * Microsoft
+
