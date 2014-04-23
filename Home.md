@@ -36,8 +36,9 @@ Most of this ClojureScript Stone Soup project will live in this wiki pages. The 
 * Browser tools
 
 ## Building your first project
+* [[Books about ClojureScript programming][Books]]
+* [[ClojureScript tutorials][Tutorials]]
 * Hello world with leiningen
-* [[ClojureScript tutorials][Tutorials]
 
 ## Frameworks and libraries
 * Om
