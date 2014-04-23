@@ -41,7 +41,7 @@ Most of this ClojureScript Stone Soup project will live in this wiki pages. The 
 * Hello world with leiningen
 
 ## Frameworks and libraries
-* Om
+* [[Om|Om]] - Reactive DOM manipulation library; a thin wrapper around Facebook's [React](http://facebook.github.io/react/index.html) JavaScript library. The learning curve is fairly steep, but the abstraction model is great and this is now (early 2014) quickly becoming the best-of-class tool.
 * Pedestal
 * Dom manipulation
 
