@@ -33,6 +33,9 @@ Most of this ClojureScript Stone Soup project will live in this wiki pages. The 
 * Java
 * Clojure
 * Leiningen
+* Editors, IDEs, and other programming environments
+ * [[Emacs|Emacs]]
+ * [[Light Table|Light Table]]
 * Browser tools
 
 ## Building your first ClojureScript project
