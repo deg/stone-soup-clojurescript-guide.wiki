@@ -6,5 +6,6 @@ To use Om, you really need to first understand React. The React [documentation](
 * [Lifecycle spec](http://facebook.github.io/react/docs/component-specs.html)
 
 Next, several tutorials will ease you into the Om syntax and approach to reactive programming:
-* David Nolen's [intro](https://github.com/swannodette/om/wiki/Basic-Tutorial) to creating an Om-based project with [[Light Table|Light Table]].
-* Mimmo Cosenza's [guide](https://github.com/magomimmo/om-start-template) explaining how to use [[Emacs|Emacs]] and [[nRepl|nRepl]] instead.
+* David Nolen's [intro](https://github.com/swannodette/om/wiki/Basic-Tutorial) to creating an Om-based project with [[Light Table|Light Table]]. Mimmo Cosenza has created a [guide](https://github.com/magomimmo/om-start-template) explaining how to use [[Emacs|Emacs]] and [[nRepl|nRepl]] instead.
+* Nolen has also included decent [documentation]() and [overview]() in the [Om readme](https://github.com/swannodette/om/blob/master/README.md), but these are definitely easier to understand once you've read some of the supporting React documents.
+* 
