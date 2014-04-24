@@ -22,3 +22,4 @@ Next, several tutorials will ease you into the Om syntax and approach to reactiv
 
 ### Interesting bits that I've not yet looked at too carefully
 * Leiningen [template](https://github.com/jalehman/om-starter) that makes it easier to run server and build client from a single cli command.
+* The React tutorial, redone [here](https://github.com/jalehman/react-tutorial-om) and [here](https://github.com/jalehman/omtut-starter) in Om.
