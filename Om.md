@@ -1,4 +1,4 @@
-[Om](https://github.com/swannodette/om) is [David Nolen](https://github.com/swannodette)'s thin ClojureScript wrapper around Facebook's [React](http://facebook.github.io/react/index.html). The combination allows for a clean functional approach to DOM-centric client programming, leveraging the strengths of Clojure for browser-based client development.
+[Om](https://github.com/swannodette/om) is [David Nolen](https://github.com/swannodette)'s thin ClojureScript wrapper around Facebook's [React](http://facebook.github.io/react/index.html). The combination allows for a clean functional approach to DOM-centric client programming, leveraging the strengths of Clojure and [[core.async|core.async]] for browser-based client development.
 
 To use Om, you really need to first understand React. The React [documentation](http://facebook.github.io/react/docs/) and [blog](http://facebook.github.io/react/blog/) are excellent, including the following articles which offer a good entry ramp.
 * [React tutorial](http://facebook.github.io/react/docs/tutorial.html)
