@@ -1,0 +1,1 @@
+Very cute [quick intro to Datomic](http://gigasquidsoftware.com/blog/2015/08/15/conversations-with-datomic/)
