@@ -1,0 +1,2 @@
+* General Leiningen docs: https://github.com/technomancy/leiningen/blob/master/doc/TUTORIAL.md
+* [Checkout dependencies](https://github.com/technomancy/leiningen/blob/master/doc/TUTORIAL.md#checkout-dependencies)
