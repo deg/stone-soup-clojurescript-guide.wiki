@@ -1,1 +1,2 @@
-[Arachne](http://docs.arachne-framework.org/) is an interesting new framework, started in 2016.
+- [Arachne](http://docs.arachne-framework.org/) is an interesting new framework, started in 2016.
+- [Vase](https://github.com/cognitect-labs/vase) - Lightweight open-source layer over Pedestal and Datomic, for quickly generating microservices.
