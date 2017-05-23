@@ -1,4 +1,4 @@
-[Reagent](http://reagent-project.github.io/) is an opinionated  CLJS wrapper around Facebook's [React](https://facebook.github.io/react/)
+[Reagent](http://reagent-project.github.io/) is an opinionated  CLJS wrapper around Facebook's [React](https://facebook.github.io/react/). I prefer it to [Om](https://github.com/deg/stone-soup-clojurescript-guide/wiki/Om), but that might just be my insufficient exposure to the latter.
 
 ## Documentation Resources
 * Great introduction and deep-dive into Reagent:
