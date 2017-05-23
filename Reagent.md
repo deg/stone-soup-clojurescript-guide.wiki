@@ -1,5 +1,13 @@
+[Reagent](http://reagent-project.github.io/) is an opinionated  CLJS wrapper around Facebook's [React](https://facebook.github.io/react/)
+
+## Documentation Resources
 * Great introduction and deep-dive into Reagent:
   * http://timothypratley.blogspot.co.il/2017/01/reagent-deep-dive-part-1.html
   * http://timothypratley.blogspot.co.il/2017/01/reagent-deep-dive-part-2-lifecycle-of.html
   * http://timothypratley.blogspot.co.il/2017/01/reagent-deep-dive-part-3-sequences.html
   * http://timothypratley.blogspot.co.il/2017/01/reagent-deep-dive-part-4-application.html
+
+## Related Libraries
+
+* [Re-com](https://github.com/Day8/re-com). Library of CLJS UI components. Desktop-centric, but built on Bootsrap and good enough for simple mobile sites too.
+  * [Re-Com demo](http://re-demo.s3-website-ap-southeast-2.amazonaws.com/). Documentation and live samples of each re-com component.
