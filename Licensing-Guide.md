@@ -1,0 +1,1 @@
+<https://choosealicense.com/> - Description of many different FOSS licenses.
