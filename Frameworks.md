@@ -1,2 +1,3 @@
 - [Arachne](http://docs.arachne-framework.org/) is an interesting new framework, started in 2016.
 - [Vase](https://github.com/cognitect-labs/vase) - Lightweight open-source layer over Pedestal and Datomic, for quickly generating microservices.
+- [Mies](https://github.com/swannodette/mies) - Lightweight Lein template for simple ClojureScript projects. Nice for libraryr apps
