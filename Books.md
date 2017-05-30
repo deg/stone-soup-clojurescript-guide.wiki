@@ -2,6 +2,14 @@
 
 * Mimo Cosenza has assembled a great list of Clojure books. Search for "Here are some book recommendations" in [this page](https://github.com/magomimmo/modern-cljs).
 
+## Book publishers
+
+Publishers who have released Clojure-related books
+
+* [LeanPub](https://leanpub.com/)
+* Manning
+* O'Reilly
+
 ## Book reviews
 
 ### 2015
