@@ -1,0 +1,1 @@
+* [Cortex](https://github.com/thinktopic/cortex) - Open-source neural networks, regression and feature learning in Clojure.
