@@ -1,0 +1,1 @@
+* [Enabling HTTPS on Your Servers](https://developers.google.com/web/fundamentals/security/encrypt-in-transit/enable-https?hl=en) - Google's intro doc on moving servers to HTTPS
