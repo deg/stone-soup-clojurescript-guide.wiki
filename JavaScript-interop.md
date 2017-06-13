@@ -1,1 +1,2 @@
 * [cljsjs](https://github.com/cljsjs/packages) - Many JavaScript libraries, wrapped for use in ClojureScript
+* [cljs-oops](https://github.com/binaryage/cljs-oops) - Interesting replacement of maintaining externs.
