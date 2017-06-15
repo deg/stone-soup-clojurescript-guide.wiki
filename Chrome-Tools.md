@@ -1,0 +1,2 @@
+* [Dirac](https://github.com/binaryage/dirac) - Interesting fork of [Chrome DevTools](https://developer.chrome.com/devtools) for ClojureScript development.
+* [Klang](https://github.com/rauhs/klang - Browser-based ClojureScript logging toolset
