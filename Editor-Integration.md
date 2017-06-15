@@ -1,3 +1,5 @@
+# Emacs
+
 Emacs is an editor. It's been around since 1976 (well, not the current implementation, but TECO is cool too!) Some of us think it's better than anything newer.
 
 [Good beginner's guide to running a Clojure REPL from Emacs](http://www.braveclojure.com/using-emacs-with-clojure/)
@@ -16,3 +18,10 @@ Powerful Emacs/Clojure integration
 
 ### Emacs setup
 * BBatsov's [Prelude](https://github.com/bbatsov/prelude)
+
+# Cursive
+
+# Light Table
+
+# Others / catch-all
+* Interesting [talk](https://www.youtube.com/watch?v=buPPGxOnBnk) about Proto REPL, built on Github's [Atom](https://atom.io/)
