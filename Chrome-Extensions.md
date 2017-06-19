@@ -1,1 +1,2 @@
 * [Chromex](https://github.com/binaryage/chromex) - Library supporting writing Chrome extensions in ClojureScript
+* [Relevance](https://gitlab.com/ricardojmendez/relevance) - Interesting Chrome extension written in ClojureScript. Sorts tabs based on amount of activity.  See also: [Relevance homepage](https://numergent.com/relevance/), app on [Chrome store](https://chrome.google.com/webstore/detail/relevance-smart-tab-organ/hgklcaodfmndpkajdmcmlpihhoenhpbp), and [initial announcement](http://numergent.com/2015-11/Relevance-Preview-release.html).
