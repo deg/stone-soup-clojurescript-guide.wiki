@@ -19,7 +19,7 @@ Most of this ClojureScript Stone Soup project will live in this wiki pages. The 
 * [[Please contribute|Contribute]]
 * [[License|License]]
 
-## What is Clojure?
+## What is [[Clojure|Clojure]]?
 * Lisp
 * Functional programming
 * Books to read
@@ -45,6 +45,8 @@ Most of this ClojureScript Stone Soup project will live in this wiki pages. The 
 
 ## Frameworks and libraries
 * [[Om|Om]] - Reactive DOM manipulation library; a thin wrapper around Facebook's [React](http://facebook.github.io/react/index.html) JavaScript library. The learning curve is fairly steep, but the abstraction model is great and this is now (early 2014) quickly becoming the best-of-class tool.
+* Reagent
+* Re-frame
 * [[Pedestal|Pedestal]]
 * [[Hoplon|Hoplon]]
 * Dom manipulation
@@ -56,10 +58,10 @@ Most of this ClojureScript Stone Soup project will live in this wiki pages. The 
 * Reloading namespaces
 
 ## Related technologies
-* HTML5
+* [[HTML5|HTML5]]
 
 ## Client-server apps
-* Ajax libs
+* [[Ajax|Ajax]] libs
 * Scalability
 * Databases
 
