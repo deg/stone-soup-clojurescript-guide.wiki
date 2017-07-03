@@ -6,7 +6,7 @@ The rest of this page is mostly ancient gubbish: early notes from a few years ag
 
 Feel free to browse, or suggest changes. PRs accepted happily.
 
-## Old start page...
+# Old start page...
 
 I hope this will become a useful guide for ClojureScript (CLJS) developers. I am starting it now, April 2014, to "scratch my own itch". I am an occasional CLJS developer, fascinated by the power and flexibility of this new language but discouraged -- ironically enough -- by the rapid rate at which the development tool-chain is improving. Though this improvement is wonderful, it means that I spend way too much time upgrading my tools rather than focusing on my projects.
 
