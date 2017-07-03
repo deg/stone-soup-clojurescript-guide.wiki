@@ -2,7 +2,7 @@
 
 I started this Wiki a few years back as I tried to navigate the fast-changing space of ClojureScript tools. I abandoned it for a while, but picked it up again recently (mid-2017).
 
-The rest of this page is mostly ancient gubbish: early notes from a few years ago. Rest of the pages in the Wiki are somewhat more useful - a raw capture of interesting links as I come across them, with incremental attempts at organization.
+The rest of this page is mostly ancient gubbish: early notes from a few years ago. Rest of the pages in the Wiki are somewhat more useful - a raw capture of interesting links as I come across them, with incremental attempts at organization. My focus here is no longer exclusively ClojureScript; I'll include tidbits about related areas too, mostly in the Clojure/CLJS space, but with some blurring of the boundaries to include other tools too.
 
 Feel free to browse, or suggest changes. PRs accepted happily.
 
