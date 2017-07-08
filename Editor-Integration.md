@@ -6,6 +6,7 @@ Emacs is an editor. It's been around since 1976 (well, not the current implement
 
 ## Useful libraries to look at
 * [clj-refactor](https://github.com/clojure-emacs/clj-refactor.el/wiki)
+* [Lispy](https://github.comabo-abo/lispy)
 * [Eastwood](https://github.com/jonase/eastwood) - Linter
 
 ## [Cider](https://github.com/clojure-emacs/cider)
