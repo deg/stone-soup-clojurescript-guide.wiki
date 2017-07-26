@@ -1,0 +1,1 @@
+* Good Stuart Halloway talk on REPL and debugging: https://vimeo.com/223309989
