@@ -8,3 +8,7 @@ Some notes and useful links:
 - [Data Sorcery](https://data-sorcery.org/) - Blog about Incanter
 - [Github repo](https://github.com/incanter/incanter)
 - [Google Group](https://groups.google.com/forum/#!forum/incanter) - seems to average about a conversation per month
+
+### Kixi
+
+- https://github.com/MastodonC/kixi.stats
