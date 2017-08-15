@@ -1,4 +1,4 @@
-[Firebase](https://firebase.google.com), owned by Googgle, offers a rich database and hosting environment.
+[Firebase](https://firebase.google.com), owned by Google, offers a rich database and hosting environment.
 
 Side note: The [Firebase 3.0 porting guide](https://firebase.google.com/support/guides/firebase-web) contains a lot of useful info.
 
