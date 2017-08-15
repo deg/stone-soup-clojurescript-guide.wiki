@@ -1,1 +1,2 @@
 * [DevCards](https://github.com/bhauman/devcards) - Interactive visual ClojureScript REPL. A tool for playing with speculative app features.
+* [Nighlight](https://github.com/oakes/Nightlight) - Very interesting library to embed an in-process editor in a running Clojure(Script) project
