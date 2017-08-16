@@ -1,3 +1,4 @@
+* My own comparison [spreadsheet](https://goo.gl/ZZH8fm) of client/server templates and frameworks
 * Actively-maintained [list](https://github.com/hantuzun/awesome-clojurescript) of many major ClojureScript frameworks, libraries, and wrappers.
 * Nice, but dated, [overview](http://www.lispcast.com/what-web-framework-should-i-use) of web app frameworks
 * [Arachne](http://docs.arachne-framework.org/) is an interesting new framework, started in 2016.
