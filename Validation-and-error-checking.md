@@ -1,0 +1,1 @@
+* Spec-based ClojureScript validation library, primarily for forms: https://github.com/alexanderkiel/phrase
