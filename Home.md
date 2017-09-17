@@ -83,7 +83,7 @@ Most of this ClojureScript Stone Soup project will live in this wiki pages. The 
 * PhantomJS
 * Browser-based tools
 
-## Deployment
+## [[Deployment tools]]
 * Heroku
 * AWS
 
